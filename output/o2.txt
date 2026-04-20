@@ -1,0 +1,32 @@
+
+Job ID: 1234
+  Invalid opcode
+IC=1  IR=  TTC=1  TTL=20001000  LLC=0  TLL=1000
+
+Job ID: 1234
+  Job terminated normally
+IC=1  IR=  TTC=1  TTL=20001000  LLC=0  TLL=1000
+
+Job ID: 5678
+  Invalid opcode
+IC=1  IR=  TTC=1  TTL=50005000  LLC=0  TLL=5000
+
+Job ID: 5678
+  Job terminated normally
+IC=1  IR=  TTC=1  TTL=50005000  LLC=0  TLL=5000
+
+Job ID: 1234
+  Invalid opcode
+IC=1  IR=  TTC=1  TTL=20001000  LLC=0  TLL=1000
+
+Job ID: 1234
+  Job terminated normally
+IC=1  IR=  TTC=1  TTL=20001000  LLC=0  TLL=1000
+
+Job ID: 5678
+  Invalid opcode
+IC=1  IR=  TTC=1  TTL=50005000  LLC=0  TLL=5000
+
+Job ID: 5678
+  Job terminated normally
+IC=1  IR=  TTC=1  TTL=50005000  LLC=0  TLL=5000
